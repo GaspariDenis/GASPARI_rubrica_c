@@ -33,7 +33,7 @@ int main()
             printf("inserisci il numero di telefono.\n");
             scanf(MOD, telefono);
             if (!AggiugiContatto(nome, cognome, telefono)) {
-                printf("ERRORE, è finito lo spazio nella tua rubbrica.\n");
+                printf("ERRORE, è finito lo spazio nella tua rubrica.\n");
             }
             printf("aggiunto con successo...\n");
             break;
